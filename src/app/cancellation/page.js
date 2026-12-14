@@ -46,7 +46,7 @@ export default function CancellationPage() {
           <HighlightBox>
             All cancellation requests must be sent to:
             <br />📧 crewshoot25@gmail.com
-            <br />📱 WhatsApp: +91 62819 98732
+            <br />📱 WhatsApp: +91 90327 80496
           </HighlightBox>
         </>
       ),
@@ -195,7 +195,7 @@ export default function CancellationPage() {
         <p>
           For cancellation, refund, or rescheduling:
           <br />📧 crewshoot25@gmail.com
-          <br />📱 +91 62819 98732 (WhatsApp)
+          <br />📱 +91 90327 80496 (WhatsApp)
           <br />🌐 www.crewshoot.in
         </p>
       ),

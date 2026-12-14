@@ -59,7 +59,7 @@ export default function PricingBestsellers() {
             </ul>
 
             <a 
-              href="https://wa.me/916281998732?text=Hey%20Crewshoot!%20I%20want%20Crewshoot%20Edition%201%20Reel%20Rs1899"
+              href="https://wa.me/919032780496?text=Hey%20Crewshoot!%20I%20want%20Crewshoot%20Edition%201%20Reel%20Rs1899"
               target="_blank"
               rel="noreferrer"
               className="w-full block text-center border-2 border-white/10 group-hover:border-accent/50 group-hover:bg-accent group-hover:text-black text-white font-black uppercase tracking-widest py-5 rounded-2xl transition-all duration-300 italic"
@@ -102,7 +102,7 @@ export default function PricingBestsellers() {
             </ul>
 
             <a 
-              href="https://wa.me/916281998732?text=Hey%20Crewshoot!%20I%20want%20Crewshoot%20Edition%202%20Reels%20Rs3899"
+              href="https://wa.me/919032780496?text=Hey%20Crewshoot!%20I%20want%20Crewshoot%20Edition%202%20Reels%20Rs3899"
               target="_blank"
               rel="noreferrer"
               className="w-full block text-center bg-accent hover:bg-white text-black font-black uppercase tracking-widest py-5 rounded-2xl transition-all duration-300 italic shadow-[0_10px_20px_rgba(245,166,35,0.3)]"

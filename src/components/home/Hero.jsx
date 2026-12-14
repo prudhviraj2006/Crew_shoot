@@ -152,7 +152,7 @@ export default function Hero() {
               className="flex flex-wrap items-center gap-6"
             >
                <motion.a
-                href="https://wa.me/916281998732?text=Hey%20Crewshoot!%20I%20want%20to%20book%20an%20instant%20reel!"
+                href="https://wa.me/919032780496?text=Hey%20Crewshoot!%20I%20want%20to%20book%20an%20instant%20reel!"
                 target="_blank"
                 rel="noreferrer"
                 animate={{ scale: [1, 1.05, 1] }}

@@ -48,7 +48,7 @@ export default function RootLayout({ children }) {
     "name": "Crewshoot",
     "description": "Tirupati's First Instant Reel Service. Shoot, Edit, Deliver in Minutes.",
     "url": "https://www.crewshoot.in",
-    "telephone": "+916281998732",
+    "telephone": "+919032780496",
     "email": "crewshoot25@gmail.com",
     "address": {
       "@type": "PostalAddress",
@@ -66,7 +66,7 @@ export default function RootLayout({ children }) {
     "image": "https://www.crewshoot.in/logo.png",
     "sameAs": [
       "https://www.instagram.com/crewshoot.in",
-      "https://wa.me/916281998732"
+      "https://wa.me/919032780496"
     ],
     "aggregateRating": {
       "@type": "AggregateRating",
